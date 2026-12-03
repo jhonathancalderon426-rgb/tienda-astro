@@ -1,0 +1,33 @@
+---
+// =========================================================
+// Layout.astro · El "molde" que comparten TODAS las páginas
+// Aquí va lo que se repite: <head>, encabezado y pie.
+// Cada página solo envía su contenido a través del <slot />.
+// =========================================================
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+// Props: datos que cada página le envía al layout
+const { titulo, descripcion = "Artesanías de Cuenca y del Austro ecuatoriano" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={descripcion} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{titulo} | Tienda Austro</title>
+  </head>
+  <body>
+    <Header />
+
+    <main class="contenedor">
+      <!-- Aquí "cae" el contenido de cada página -->
+      <slot />
+    </main>
+
+    <Footer />
+  </body>
+</html>
