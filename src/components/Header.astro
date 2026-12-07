@@ -5,10 +5,13 @@
 // replace quita la "/" final: "/productos/" → "/productos" ("/" queda igual)
 const rutaActual = Astro.url.pathname.replace(/(.)\/$/, "$1");
 
+
 const enlaces = [
   { texto: "Inicio", href: "/" },
   { texto: "Productos", href: "/productos" },
+  { texto: "Nosotros", href: "/nosotros" },
 ];
+
 ---
 
 <header class="encabezado">

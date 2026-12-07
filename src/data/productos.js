@@ -62,4 +62,33 @@ export const productos = [
     descripcion: "Bolso tejido, resistente y perfecto para el mercado.",
     destacado: false,
   },
+
+{
+  id: 7,
+  nombre: "Tabla artesanal de madera",
+  categoria: "Madera",
+  precio: 18.50,
+  imagen: "/img/bolso.svg",
+  descripcion: "Tabla decorativa y funcional elaborada por artesanos del Austro.",
+  destacado: true,
+},
+{
+  id: 8,
+  nombre: "Camino de mesa tejido",
+  categoria: "Textiles",
+  precio: 26.00,
+  imagen: "/img/poncho.svg",
+  descripcion: "Textil artesanal con colores cálidos inspirado en los paisajes andinos.",
+  destacado: false,
+},
+{
+  id: 9,
+  nombre: "Colgante de cerámica",
+  categoria: "Cerámica",
+  precio: 14.75,
+  imagen: "/img/jarron.svg",
+  descripcion: "Pieza decorativa hecha a mano para dar un toque tradicional a tu hogar.",
+  destacado: false,
+},
+
 ];

@@ -1,0 +1,116 @@
+
+---
+import Layout from "../layouts/Layout.astro";
+import Beneficio from "../components/Beneficio.astro";
+---
+
+<Layout
+  titulo="Nosotros"
+  descripcion="Conoce nuestra tienda y nuestras artesanías del Austro ecuatoriano"
+>
+  <section class="presentacion">
+    <h1>Sobre Nosotros</h1>
+
+    <p>
+      Bienvenidos a Tienda Austro, un espacio dedicado a ofrecer
+      productos artesanales representativos de nuestra hermosa
+      región del Austro ecuatoriano.
+    </p>
+
+    <p>
+      Nuestro objetivo es dar a conocer la cultura, tradición y
+      creatividad de nuestros artesanos, ofreciendo productos
+      únicos elaborados con dedicación y esfuerzo.
+    </p>
+  </section>
+
+  <section class="mision">
+    <h2>Nuestra Misión</h2>
+    <p>
+      Promover las artesanías ecuatorianas mediante una tienda
+      en línea que permita conocer y adquirir productos
+      elaborados por manos talentosas de nuestra región.
+    </p>
+
+    <h2>Nuestra Visión</h2>
+    <p>
+      Ser una tienda reconocida por representar la identidad
+      cultural del Austro y apoyar el trabajo de los artesanos.
+    </p>
+  </section>
+
+  <section class="valores">
+    <h2>¿Por qué elegirnos?</h2>
+
+    <div class="grilla-beneficios">
+      <Beneficio
+        icono="🏺"
+        titulo="Calidad artesanal"
+        texto="Productos elaborados con dedicación y materiales de calidad."
+      />
+
+      <Beneficio
+        icono="❤️"
+        titulo="Amor por la tradición"
+        texto="Conservamos las costumbres y técnicas de nuestros artesanos."
+      />
+
+      <Beneficio
+        icono="🤝"
+        titulo="Apoyo local"
+        texto="Impulsamos el talento y el trabajo de los productores del Austro."
+      />
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .presentacion {
+    text-align: center;
+    padding: 45px 25px;
+    background: #f6e7c8;
+    border-radius: 14px;
+  }
+
+  .presentacion h1 {
+    color: #b5482f;
+    font-size: 2.5rem;
+  }
+
+  .presentacion p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #6f665e;
+    font-size: 1.05rem;
+  }
+
+  .mision {
+    padding: 35px 10px;
+  }
+
+  .mision h2 {
+    color: #b5482f;
+  }
+
+  .mision p {
+    color: #6f665e;
+  }
+
+  .valores {
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .grilla-beneficios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+  }
+
+  @media (max-width: 700px) {
+    .grilla-beneficios {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
