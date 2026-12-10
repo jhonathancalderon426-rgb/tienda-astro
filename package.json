@@ -13,5 +13,19 @@
   },
   "dependencies": {
     "astro": "^7.4.14"
-  }
+  },
+  "description": "```sh npm create astro@latest -- --template basics ```",
+  "main": "index.js",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhonathancalderon426-rgb/tienda-astro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jhonathancalderon426-rgb/tienda-astro/issues"
+  },
+  "homepage": "https://github.com/jhonathancalderon426-rgb/tienda-astro#readme"
 }
